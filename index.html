@@ -73,7 +73,7 @@ var n=Math.round((dep-t0)/864e5),cd=document.getElementById('cd'),txt,where='';
   if(today>=li.getAttribute('data-s')&&today<=li.getAttribute('data-e')){li.className+=' now';where=li.querySelector('b').textContent;}
 });
 if(n>1)txt='還有 '+n+' 天出發';else if(n===1)txt='明天出發';else if(n===0)txt='今天出發・今晚住札幌';
-else if(n>=-8)txt='第 '+(1-n)+' 天・今晚住'+where;else if(n===-9)txt='今天返台';else txt='旅程結束，辛苦了';
+else if(n>=-8)txt='第 '+(1-n)+' 天・今晚住'+(/^[A-Za-z]/.test(where)?' ':'')+where;else if(n===-9)txt='今天返台';else txt='旅程結束，辛苦了';
 cd.textContent=txt;
 }catch(e){}})();
 </script>
