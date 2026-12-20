@@ -270,7 +270,7 @@ window.VOTE_EXTRA = {
    "where": "Tomamu 山頂",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tomamu_ski_resort_01.jpg/480px-Tomamu_ski_resort_01.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tomamu_ski_resort_01.jpg/330px-Tomamu_ski_resort_01.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Tomamu_ski_resort_01.jpg",
    "imgNote": "示意"
   },
@@ -285,7 +285,7 @@ window.VOTE_EXTRA = {
    "where": "RISONARE 旁",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/TOMAMU_resort_hotel_-_MINAMINA_BEACH.jpg/480px-TOMAMU_resort_hotel_-_MINAMINA_BEACH.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/TOMAMU_resort_hotel_-_MINAMINA_BEACH.jpg/330px-TOMAMU_resort_hotel_-_MINAMINA_BEACH.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:TOMAMU_resort_hotel_-_MINAMINA_BEACH.jpg"
   },
   {
@@ -299,7 +299,7 @@ window.VOTE_EXTRA = {
    "where": "薄野",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ganso_Ramen_Street_by_zezebono_in_Sapporo%2C_Hokkaido.jpg/480px-Ganso_Ramen_Street_by_zezebono_in_Sapporo%2C_Hokkaido.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ganso_Ramen_Street_by_zezebono_in_Sapporo%2C_Hokkaido.jpg/330px-Ganso_Ramen_Street_by_zezebono_in_Sapporo%2C_Hokkaido.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Ganso_Ramen_Street_by_zezebono_in_Sapporo%2C_Hokkaido.jpg"
   },
   {
@@ -313,7 +313,7 @@ window.VOTE_EXTRA = {
    "where": "薄野",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jingisukan_at_Asahi_Beer_Community_Hall.jpg/480px-Jingisukan_at_Asahi_Beer_Community_Hall.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jingisukan_at_Asahi_Beer_Community_Hall.jpg/330px-Jingisukan_at_Asahi_Beer_Community_Hall.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Jingisukan_at_Asahi_Beer_Community_Hall.jpg",
    "imgNote": "示意"
   },
@@ -328,7 +328,7 @@ window.VOTE_EXTRA = {
    "where": "大通～薄野",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Tanukikoji_01.jpg/480px-Tanukikoji_01.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Tanukikoji_01.jpg/330px-Tanukikoji_01.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Tanukikoji_01.jpg"
   },
   {
@@ -342,7 +342,7 @@ window.VOTE_EXTRA = {
    "where": "大通",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/KITAKARO_Sapporo_Honkan_interior_201904.jpg/480px-KITAKARO_Sapporo_Honkan_interior_201904.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/KITAKARO_Sapporo_Honkan_interior_201904.jpg/330px-KITAKARO_Sapporo_Honkan_interior_201904.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:KITAKARO_Sapporo_Honkan_interior_201904.jpg"
   },
   {
@@ -368,7 +368,7 @@ window.VOTE_EXTRA = {
    "where": "堺町通",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/220721_LeTAO_Otaru_Hokkaido_Japan02s3.jpg/480px-220721_LeTAO_Otaru_Hokkaido_Japan02s3.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/220721_LeTAO_Otaru_Hokkaido_Japan02s3.jpg/330px-220721_LeTAO_Otaru_Hokkaido_Japan02s3.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:220721_LeTAO_Otaru_Hokkaido_Japan02s3.jpg"
   },
   {
@@ -382,7 +382,7 @@ window.VOTE_EXTRA = {
    "where": "美瑛 白金溫泉",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Shirahige_Falls%2C_Biei_River%2C_Hokkaido%2C_Japan.jpg/480px-Shirahige_Falls%2C_Biei_River%2C_Hokkaido%2C_Japan.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Shirahige_Falls%2C_Biei_River%2C_Hokkaido%2C_Japan.jpg/330px-Shirahige_Falls%2C_Biei_River%2C_Hokkaido%2C_Japan.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Shirahige_Falls%2C_Biei_River%2C_Hokkaido%2C_Japan.jpg"
   },
   {
@@ -396,7 +396,7 @@ window.VOTE_EXTRA = {
    "where": "登別溫泉",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Noboribetsu_bear_park.jpg/480px-Noboribetsu_bear_park.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Noboribetsu_bear_park.jpg/330px-Noboribetsu_bear_park.jpg",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Noboribetsu_bear_park.jpg"
   },
   {
@@ -410,7 +410,7 @@ window.VOTE_EXTRA = {
    "where": "新千歲機場",
    "reason": "",
    "status": "seed",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jaga_Pokkuru_01.JPG/480px-Jaga_Pokkuru_01.JPG",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jaga_Pokkuru_01.JPG/330px-Jaga_Pokkuru_01.JPG",
    "imgSrc": "https://commons.wikimedia.org/wiki/File:Jaga_Pokkuru_01.JPG"
   }
  ]
