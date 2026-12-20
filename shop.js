@@ -14,7 +14,7 @@
 
   var PICKS = [
     ["甜點伴手禮", ["白色戀人", "ROYCE' 生巧克力", "ROYCE' 洋芋片巧克力", "六花亭 奶油葡萄夾心餅", "LeTAO 雙層起司蛋糕", "柳月 三方六", "北菓樓 開拓米果", "花畑牧場 生牛奶糖"]],
-    ["零食", ["Calbee 薯條三兄弟", "夕張哈密瓜果凍", "北海道干貝糖（干貝乾）", "日高昆布"]],
+    ["零食", ["Calbee 薯條三兄弟", "夕張哈密瓜果凍", "干貝乾（帆立貝柱）", "日高昆布"]],
     ["酒類", ["札幌經典啤酒（北海道限定）", "Nikka 余市威士忌", "男山 日本酒"]],
     ["生活小物", ["北見薄荷油", "北海道馬油"]]
   ];
@@ -158,7 +158,7 @@
     $("gate").hidden = true; $("main").hidden = false;
     $("who").hidden = false;
     $("who").innerHTML = "<span>" + esc(name) + " 的清單</span><button type=\"button\" id=\"swap\">換人</button>";
-    $("swap").onclick = function () { name = ""; render(); };
+    $("swap").onclick = function () { name = ""; render(); loadVoters(); };
 
     var items = live(), todo = items.filter(function (x) { return !x.b; }), done = items.filter(function (x) { return x.b; });
     function tot(a) { return a.reduce(function (s, x) { return s + x.p * x.q; }, 0); }
@@ -182,7 +182,7 @@
       var meta = [x.q > 1 ? x.q + " 個" + (x.p ? "・每個 " + yen(x.p) : "") : "", x.w].filter(Boolean).join("・");
       return "<div class=\"it" + (x.b ? " done" : "") + (dirty[x.id] ? " wait" : "") + "\">" +
         "<button type=\"button\" class=\"ck\" data-ck=\"" + x.id + "\" role=\"checkbox\" aria-checked=\"" + x.b + "\" aria-label=\"" + esc(x.t) + (x.b ? " 已買" : " 還沒買") + "\">" + (x.b ? "✓" : "") + "</button>" +
-        "<span class=\"nm\"><b>" + esc(x.t) + "</b>" + (meta || dirty[x.id] ? "<small>" + esc(meta) + "</small>" : "") + "</span>" +
+        "<span class=\"nm\"><b>" + esc(x.t) + "</b>" + (meta || dirty[x.id] ? "<small>" + esc(meta) + (dirty[x.id] ? "<span class=\"wt\">" + (meta ? "・" : "") + "還沒送出</span>" : "") + "</small>" : "") + "</span>" +
         "<span class=\"pr\">" + (x.p ? yen(x.p * x.q) + (showTw ? "<span class=\"tw\">" + twd(x.p * x.q) + "</span>" : "") : "") + "</span>" +
         "<button type=\"button\" class=\"ed\" data-ed=\"" + x.id + "\" aria-label=\"修改 " + esc(x.t) + "\">改</button></div>";
     }
