@@ -155,7 +155,7 @@ label.f{color:#c9d6e2}
 <body>
 <div class="topbar"><a href="index.html">‹ 首頁</a><span id="sync" class="sync" role="status" aria-live="polite"></span></div>
 <div class="hero"><div class="eb">HOKKAIDO・分帳</div><h1>💴 分帳</h1><p>誰先付、誰有份記下來，最後算出誰該給誰多少。大家共用同一本帳。</p></div>
-<div class="wrap">
+<div class="wrap"><p style="background:#fff3cd;color:#5c4400;border-radius:8px;padding:6px 10px;font-size:13px;margin-top:10px">預覽版：假資料，不會寫進共用帳本</p>
 
 <div class="box" id="settleBox">
 <h2>結算 <small id="settleNote"></small></h2>
@@ -167,7 +167,7 @@ label.f{color:#c9d6e2}
 <details style="margin-top:8px"><summary class="muted">每個人的收支</summary><div id="bals" style="margin-top:6px"></div></details>
 </div>
 
-<div class="box"><p style="background:#fff3cd;color:#5c4400;border-radius:8px;padding:6px 10px;font-size:13px;margin-bottom:8px">預覽版：假資料，不會寫進共用帳本</p>
+<div class="box">
 <h2>帳目 <small id="cnt"></small></h2>
 <div class="filters" id="filters"><div class="frow" id="fWho" aria-label="看誰"></div><div class="frow" id="fDay" aria-label="看哪天"></div></div>
 <div class="whobox" id="who" hidden></div>
@@ -175,14 +175,14 @@ label.f{color:#c9d6e2}
 <div id="list"></div>
 </div>
 
-<div class="box"><p style="background:#fff3cd;color:#5c4400;border-radius:8px;padding:6px 10px;font-size:13px;margin-bottom:8px">預覽版：假資料，不會寫進共用帳本</p>
+<div class="box">
 <h2>成員</h2>
 <div class="chips" id="members"></div>
 <div class="row" style="margin-top:8px"><input type="text" id="newMember" maxlength="12" placeholder="新增成員名字"><button class="btn" type="button" id="addMember" style="flex:0 0 auto">加入</button></div>
 <p class="muted" style="margin-top:6px">名字和採買頁的身分一樣用。成員有帳目時不能刪。</p>
 </div>
 
-<div class="box"><p style="background:#fff3cd;color:#5c4400;border-radius:8px;padding:6px 10px;font-size:13px;margin-bottom:8px">預覽版：假資料，不會寫進共用帳本</p>
+<div class="box">
 <h2>匯率 <small>自動</small></h2>
 <p id="fxNow" aria-live="polite">抓匯率中…</p>
 <label class="f" for="myRate" style="margin-top:10px">回國換台幣用的匯率（選填）</label>
