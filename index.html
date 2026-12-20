@@ -39,6 +39,9 @@ a.feat .go{margin-left:auto;font-size:22px;color:#a17a3a;flex:none}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .grid a.card{flex-direction:column;gap:10px;min-height:128px}
 .sec{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.6);font-weight:700;margin:18px 2px 8px}
+a.sos{margin-top:10px;align-items:center;border-left:5px solid #b3261e}
+a.sos .ic{background:#fde8e6}
+a.sos .go{margin-left:auto;font-size:20px;color:#b3261e;flex:none}
 .foot{text-align:center;font-size:12px;line-height:1.6;color:#b5ced9;padding:20px 0 40px}
 @media (min-width:480px){h1{font-size:32px}.grid a.card{padding:16px}}
 </style>
@@ -61,8 +64,14 @@ a.feat .go{margin-left:auto;font-size:22px;color:#a17a3a;flex:none}
 <a class="card" href="guide.html"><span class="ic">💬</span><span><h2>討論區</h2><p>札幌、小樽、富良野、旭川、登別・具名投票，全團同步</p></span></a>
 <a class="card" href="prep.html"><span class="ic">🧳</span><span><h2>雪國準備事項</h2><p>防寒、雪靴、租車雪胎、航班延誤・勾選式清單</p></span></a>
 </div>
+<div class="sec">旅途工具</div>
+<div class="grid">
+<a class="card" href="shop.html"><span class="ic">🎁</span><span><h2>我的採買</h2><p>自己的購物清單・勾已買・台幣換算</p></span></a>
+<a class="card" href="split.html"><span class="ic">💴</span><span><h2>分帳</h2><p>記誰付了什麼，拍收據自動填，最後算誰給誰</p></span></a>
+</div>
+<a class="card sos" href="emergency.html"><span class="ic">🆘</span><span><h2>緊急資訊</h2><p>110／119・駐札幌辦事處・住宿電話・暴風雪</p></span><span class="go" aria-hidden="true">→</span></a>
 <a href="admin.html" title="管理（主揪用）" aria-label="管理（主揪用）" style="position:fixed;bottom:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(16,41,63,.35);display:flex;align-items:center;justify-content:center;font-size:15px;text-decoration:none;opacity:.6">🔑</a>
-<div class="foot">圖片來自 Wikimedia Commons・價格時間出發前請複查<br>版本 20261211-home</div>
+<div class="foot">圖片來自 Wikimedia Commons・價格時間出發前請複查<br>版本 20261221-sos</div>
 <script>
 (function(){try{
 var f=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
